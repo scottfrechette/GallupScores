@@ -1,0 +1,19 @@
+{
+  "season": 2026,
+  "week": 12,
+  "model": "claude-sonnet-5-5",
+  "generated_at": "2026-12-02T00:23:14Z",
+  "reads": {
+    "Jibreel": "Jibreel sits at 10-2 with playoff odds of 100%, though FVOA ranks the team only third and flags the schedule as lucky: 0% of random schedules would have left it ranked higher. The bench was the one soft spot, with 60.4 points left there this week, most in the league. Car put up 35.2 on the pine while NYJ managed 9.4 in the lineup. Next up is a pick'em with Heitz.",
+    "James": "James is 8-4 and second in both the standings and FVOA, so the record and the model agree for once. Playoff odds slid 13 points to 70%, which is why the next game matters. A win over Manager-Less, where James is favored by 6, lifts the odds to 89%. A loss drops them to 47%.",
+    "Marty": "Marty is 8-4 and third in the standings, but FVOA ranks the team seventh and calls the schedule lucky. Scoring is 1.5% below the league average, which is not how a contender usually looks. Playoff odds are 65%, and the pick'em with Michael swings them between 92% with a win and 31% with a loss.",
+    "Scott": "Scott is 7-5 and fourth in the standings, but FVOA has the team first by a wide margin at 11.99. The schedule is the culprit: it ranks as the hardest in the league, and 88% of random schedules would have treated him better. Odds are 87% after an 11-point drop. Bobby is next, with Scott a 16.5-point favorite, and a win moves the odds to 98%. The bench has also left 485.8 points unused, the most in the league.",
+    "Todd": "Todd is 7-5 and the league's cleanest case of overrated: winning while scoring 2.6% below the average. Playoff odds jumped 15 points to 66% anyway, and FVOA doesn't object much to the standings. Andrew is next, with Todd favored by 6. A win puts the odds at 89%, and a loss drops them to 36%.",
+    "Andrew": "Andrew is 6-6 and has a lucky schedule to thank for it, with scoring 8% below the league average and FVOA ranking the team ninth. Playoff odds are 8%, up 5 points. Todd is next, with Andrew a 6-point underdog and a 44% chance to win. A win lifts the odds to 21%, and a loss takes them to 0%.",
+    "Heitz": "Heitz is 5-7 with playoff odds of just 3%, but FVOA likes the team better than the standings do, ranking it fifth against seventh. Scoring is 2.7% below average, so the optimism has limits. Jibreel is next in a pick'em. A win only gets the odds to 7%, and a loss ends them at 0%.",
+    "Michael": "Michael is 3-9 with 0% playoff odds, yet FVOA ranks the team fourth. The schedule has been unkind: 83% of random schedules would have left Michael better off, and only 9% worse. More points have been scored against Michael than against anyone else. Marty is next, with Michael a half-point favorite, and nothing changes for the playoffs either way.",
+    "Manager-Less": "Manager-Less is 3-9 and out of the playoff picture at 0%, but the schedule has been unkind, with 85% of random schedules leaving the team better off. The bench has not helped, with 395.6 points left there this season, second most in the league. James is next, with Manager-Less a 6-point underdog and a 45% chance to pull the upset.",
+    "Bobby": "Bobby is 3-9 with 0% playoff odds, and FVOA ranks the team last at -4.51, so the standings are being fair. Scoring is 9.4% below the league average, the lowest mark in the league. Scott is next, with Bobby a 16.5-point underdog, though the model gives Bobby a 35% chance to win."
+  },
+  "review_flags": []
+}
